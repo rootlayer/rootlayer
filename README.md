@@ -1,12 +1,12 @@
 <h1 align="center">Hi there, I'm Elahe Fahimi 👋</h1>
 
 <p align="center">
-  <b>Linux System Administrator & Cybersecurity Practitioner</b><br>
+  <b>Linux System Administrator & Penetration Testing </b><br>
   <em>"Build it. Break it. Understand it. Secure it."</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Company-Mobin%20Host-orange?style=flat-square&logo=server&logoColor=white" />
+  <img src="https://img.shields.io/badge/Location-Tehran%2C%20Iran-009688?style=flat-square&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-Infrastructure%20&%20Pentesting-blue?style=flat-square&logo=kalilinux&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=rootlayer&color=blueviolet&style=flat-square&label=Profile+Views" alt="Views" />
 </p>
