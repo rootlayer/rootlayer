@@ -2,7 +2,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rootlayer&color=blueviolet&style=flat-square&label=Profile+Views" alt="Visitor Count" />
   <img src="https://img.shields.io/badge/Role-Linux%20SysAdmin%20&%20Pentester-blue?style=flat-square&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Company-Mobin%20Host-orange?style=flat-square&logo=server&logoColor=white" />
   <img src="https://img.shields.io/badge/Location-Tehran%2C%20Iran-green?style=flat-square" />
 </p>
 
