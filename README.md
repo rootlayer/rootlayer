@@ -60,7 +60,7 @@
   <img src="https://img.shields.io/badge/PWK-red?style=flat-square" />
   <img src="https://img.shields.io/badge/CEH-red?style=flat-square" />
   <img src="https://img.shields.io/badge/Security%2B-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/CCAN-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/CCNA-purple?style=flat-square" />
 </p>
 
 ---
