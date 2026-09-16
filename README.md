@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Linux System Administrator & Cybersecurity Practitioner</b><br>
-  <em>Building 🐧 · Securing 🛡️ · Monitoring 📊 · Breaking ⚔️</em>
+  <em>"Build it. Break it. Understand it. Secure it."</em>
 </p>
 
 <p align="center">
@@ -13,26 +13,35 @@
 
 ---
 
-### 🚀 Core Stack
+### 🚀 Technical Arsenal
 
-* **🐧 Systems & Infrastructure:** `Linux (Ubuntu/Debian/RHEL)`, `Docker`, `KVM / Virtualizor`, `Nginx`, `Apache`
-* **🛡️ Security & Defense:** `Wazuh`, `ELK Stack`, `SELinux`, `Auditd`, `Fail2Ban`, `Nessus`, `OpenVAS`
-* **⚔️ Offensive & Testing:** `Burp Suite`, `OWASP Top 10`, `PortSwigger`, `Nmap`, `Privilege Escalation`
-* **💻 Scripting & Net:** `Bash`, `Python`, `TCP/IP`, `DNS`, `SSH`, `Firewalls`
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **🐧 Linux & Infra** | `Linux` · `Ubuntu` · `Debian` · `Kali` · `Docker` · `KVM` · `Virtualizor` · `Nginx` · `Apache` |
+| **🛡️ Security & Defense** | `Wazuh` · `ELK Stack` · `SELinux` · `Auditd` · `Fail2Ban` · `Nessus` · `OpenVAS` |
+| **⚔️ Offensive & Testing** | `Burp Suite` · `OWASP Top 10` · `PortSwigger` · `Nmap` · `Privilege Escalation` |
+| **💻 Scripting & Net** | `Bash` · `Python` · `TCP/IP` · `DNS` · `SSH` · `Firewalls` |
 
 ---
 
 ### 🏆 Certifications
 
 <p align="center">
-  <code>LPIC-3</code> · <code>LPIC-2</code> · <code>LPIC-1</code> · <code>SANS SEC504</code> · <code>SANS SEC542</code> · <code>PWK (OSCP)</code> · <code>CEH</code> · <code>Security+</code> · <code>CCNA</code>
+  <img src="https://img.shields.io/badge/LPIC--3-CC0000?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/LPIC--2-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/LPIC--1-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/SANS%20SEC504-FF6600?style=flat-square" />
+  <img src="https://img.shields.io/badge/SANS%20SEC542-FF3300?style=flat-square" />
+  <img src="https://img.shields.io/badge/PWK-990000?style=flat-square&logo=kali-linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/CEH-000000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Security%2B-0052CC?style=flat-square" />
+  <img src="https://img.shields.io/badge/CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
 </p>
 
 ---
 
 ### 🧠 My Approach
 
-> **Build it. Break it. Understand it. Secure it.**  
 > I believe the best way to secure infrastructure is to understand how it works — and how an attacker would try to break it.
 
 ---
