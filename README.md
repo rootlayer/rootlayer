@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <em>Linux System Administrator & Cybersecurity Practitioner | Building, Securing, Monitoring, and Breaking Linux Infrastructure.</em>
+  <em>Linux System Administrator & Penetration Testing | Building, Securing, Monitoring, and Breaking Linux Infrastructure.</em>
 </p>
 
 ---
