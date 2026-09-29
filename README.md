@@ -52,6 +52,10 @@
   <a href="https://www.linkedin.com/in/elahefahimi/">
     <img src="https://img.shields.io/badge/LinkedIn-Elahe%20Fahimi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <br>
+<a href="https://medium.com/@elahefahimi2004" target="_blank">
+  <img src="https://img.shields.io/badge/MEDIUM-ELAHE%20FAHIMI-black?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+</a>
 </p>
 
 <p align="center">
